@@ -53,7 +53,7 @@ A framework for evaluating clinical AI in low- and middle-income countries, pilo
 
 Limits are enforced in the contract, so a hijacked agent still cannot exceed its caps. The operations key can deploy and revoke but never spend, and revocation fails closed at chain, runtime and gateway.
 
-- 20 Solidity contracts on five testnets, 1,635 recorded passing tests
+- 20 Solidity source files deployed on five testnets
 - Four adversarial review rounds: eight fixes, zero exploitable custody bugs
 
 <sub>`Solidity` `Next.js` `Foundry`</sub>
